@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nour-brief.github.io/nour-brief-egypt-listing-walkthrough/sitemap.xml
